@@ -18,4 +18,4 @@ I build things that ship. Full-stack web apps in C#/.NET, systems tools in C++, 
 ---
 
 
-💼 [LinkedIn](https://www.linkedin.com/in/maksym-dumych/) · 📄 [Resume](https://topazen.github.io/resume/) · ✉️ maksym.dumych@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/maksym-dumych/) · 📄 [Resume](https://topazen.github.io/resume/) · ✉️ maksym.dumych.work@gmail.com
