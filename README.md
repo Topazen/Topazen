@@ -1,7 +1,7 @@
 
 **Software Developer | .NET, C++, Web | CS Student** — Plzeň, Czech Republic
 
-I build things that actually ship. Full-stack web apps in C#/.NET, systems tools in C++, and whatever else the project needs. 4th year CS student, learning by building real projects for real users.
+I build things that ship. Full-stack web apps in C#/.NET, systems tools in C++, and whatever else the project needs. 4th year CS student, i learn by starting the project and learning everything i need to make it work.
 
 ---
 
