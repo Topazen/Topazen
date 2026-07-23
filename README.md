@@ -1,4 +1,3 @@
-### Hey, I'm Maksym 👋
 
 **Software Developer | .NET, C++, Web | CS Student** — Plzeň, Czech Republic
 
@@ -6,7 +5,7 @@ I build things that actually ship. Full-stack web apps in C#/.NET, systems tools
 
 ---
 
-**🛠️ Tech I work with**
+**Tech I work with**
 
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet)
@@ -18,6 +17,5 @@ I build things that actually ship. Full-stack web apps in C#/.NET, systems tools
 
 ---
 
-**📌 Pinned projects below** — check them out ↓
 
 💼 [LinkedIn](https://www.linkedin.com/in/maksym-dumych/) · 📄 [Resume](https://topazen.github.io/resume/) · ✉️ maksym.dumych@gmail.com
